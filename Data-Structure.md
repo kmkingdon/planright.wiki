@@ -1,4 +1,4 @@
-Table One: User Data
+### Table One: User Data
 columns: id, Email, Username, password, teacherAccount, coachAccount
 
 Table Two: LessonTemplates
