@@ -63,5 +63,23 @@
 ## Second Wave:
 - Feature 6, 8, and 9 would create the goal setting and lesson plan history section of the app which would allow teachers to focus on solving the second part of the problem statement. 
 
+## Third Wave:
+- Feature 7 and 10 would complete the major functionality of the teacher side of the app. 
+
+## Fourth Wave:
+- Feature 12 through 16 will create the basic functionality of the coach side of the app. 
+
+## Fifth Wave:
+- Feature 17 and 18 will complete the higher functions of the coach side of the app. 
+
+## Sixth Wave:
+- Feature 11 will add authorization and user management and take the app from demo to testable in a school environment. 
+
+
+
+
+
+
+
 
 
