@@ -1,5 +1,5 @@
-# Teacher User Stories: 
-## User Stories
+# User Stories: 
+## Teacher User Stories
 1) A teacher will be able to go onto the app and access a dashboard with various menu options. 
 * Acceptance Criteria: After teacher login, redirected to a personalized dashboard with lesson plan templating, lesson plan completion, lesson plan history, goal setting, goal reflection, and exporting lesson plan menu options. 
 
@@ -27,35 +27,41 @@
 9) A teacher will be able to reflect on their lesson plans based on their goal. 
 * Acceptance Criteria: On the goal reflection, a teacher will be able to reflect daily or weekly on their goal for each of the lessons that they taught that week. 
 
+10) A teacher will be able to export lesson plans as a pdf. 
+* Acceptance Criteria: On lesson planning history, a teacher will be able to export/download selected lesson plans as a pdf. 
 
-Display current supply level for each item
-The app will allow for the assistant manager to enter current levels of all supplies (feature 2)
-Manually edit supply amounts for each item
-The app will allow for the assistant manager to set alert levels for each type of supply (feature 3)
-Set an alert level for each supply item
-The app will send automatic notifications when the levels hit those alert levels (feature 3)
-Send notification when level amount matches alert level for each item.
-The app will automatically reorder supplies that hit those alert levels (feature 4)
-Create order form with items that are at alert level
-Send notification to assistant manager to approve automatic reorder form
-After approval, sends order to Amazon via saved payment method
-#Cook: As the cook, I need all of the supplies and food available in order to make all of my dishes that are requested by the customer.
+11) A teacher will be able to create an account or login with their google account. 
+* Acceptance Criteria: On login page, a teacher will be able to create a local auth account, login to their account, or login via google. 
 
-The app will display current levels of all supplies (feature 1)
-Display current supply level for each item
-The app will allow for the cook to adjust supply levels as he/she uses materials (feature 2)
-Manually edit supply amounts for each item #Server: As the server, I need to have all the supplies I need for my customers to have a good dining experience.
-The app will display current levels of all supplies (feature 1)
-Display current supply level for each item
-The app will allow for the server to adjust supply levels as he/she uses materials (feature 2)
-Manually edit supply amounts for each item #Owner: As the owner, I need to ensure that restaurant services run smoothly to ensure a good customer experience.
-The app will display current levels of all supplies (feature 1)
-Display current supply level for each item
+12) A teacher will be able to add a coach to monitor their account. 
+* Acceptance Criteria: On teacher dashboard, a teacher will be able to enter a code to add a coach to their account. 
 
-## The supply manager app should include the following features:
+## Coach User Stories
+13) A coach will be able to login to their dashboard and see a menu for their different teacher goals/lesson plans. 
+* Acceptance Criteria: On the coach dashboard, a coach will be able to see a selection of their different teachers and view their lesson plans and goals. 
 
-Display levels of all supplies
-Allow for manual adjustment of supply levels.
-Create automatic alerts when supply levels drop below set levels.
-Automatically reorder supplies that drop below set levels.
-## Prioritization List: After interviewing the assistant manager, I set the priority list. The first and second priority are set because they are crucial needs for all users. The assistant manager, cook, server, and general manager need the product to monitor supply levels first and then allow staff to adjust the levels as they use materials. The third and fourth priorities were more in the wish-list category for only the supply manager. These two priorities would fall after the crucial needs. Alerts would be easier to setup which places it ahead of the automatic reordering.
+14) A coach will be able to send comments about each lesson plan to their selected teachers. 
+* Acceptance Criteria: On the coach lesson plan view, a coach will add and save comments to individual lesson plans. 
+
+15) A coach will be able to send comments about goals to their selected teachers. 
+* Acceptance Criteria: On the coach goal view, a coach will add and save comments to goals. 
+
+16) A coach will be able to send comments about goal reflections to their selected teachers. 
+* Acceptance Criteria: On the coach goal view, a coach will add and save comments to lesson plan reflections. 
+
+17) A coach will be able to create and send reflections for their individual teachers. 
+* Acceptance Criteria: On the coach goal view, a coach will create a reflection and save it. A coach can then send that reflection to selected teachers to complete. 
+
+18) A coach will be able to schedule daily/weekly reflections for their teachers. 
+* Acceptance Criteria: On the coach goal view, a coach will be able to schedule reflections for their teachers to complete. 
+
+# Prioritization List: 
+
+## First Wave:
+- Feature one through five will be completed first to create a working lesson planning app that a teacher can sign in, create templates, and fill out and save lesson plans. This is the basic functionality of my app. 
+
+## Second Wave:
+- Feature 6, 8, and 9 would create the goal setting and lesson plan history section of the app which would allow teachers to focus on solving the second part of the problem statement. 
+
+
+
