@@ -1,4 +1,4 @@
-# Welcome to the Plan Right wiki!
+# Welcome to the PlanRight project planning wiki!
 
 ## [Project Proposal](https://github.com/kmkingdon/planright/wiki/Project-Proposal)
 
